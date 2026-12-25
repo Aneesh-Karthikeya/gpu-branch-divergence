@@ -1,0 +1,6 @@
+{
+  "threshold": 58.015,
+  "train_mean_regret": 1.0,
+  "train_rows": 30,
+  "train_size": "1920x1080"
+}

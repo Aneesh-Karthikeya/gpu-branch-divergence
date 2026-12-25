@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
